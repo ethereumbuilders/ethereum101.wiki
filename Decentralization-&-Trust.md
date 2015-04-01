@@ -1,4 +1,5 @@
 Centralized Systems
+
 slide1
 * Centralized systems can range in context 
 * The solar system is a centralized system 
