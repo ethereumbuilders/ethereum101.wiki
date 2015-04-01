@@ -1,7 +1,7 @@
 Centralized Systems
 slide1
--Centralized systems can range in context 
--The solar system is a centralized system 
+*-Centralized systems can range in context 
+*-The solar system is a centralized system 
 -Dictatorships
 -Centralized systems in computing
 
