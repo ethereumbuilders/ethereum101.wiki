@@ -1,9 +1,9 @@
 Centralized Systems
 slide1
-*-Centralized systems can range in context 
-*-The solar system is a centralized system 
--Dictatorships
--Centralized systems in computing
+* -Centralized systems can range in context 
+* -The solar system is a centralized system 
+* -Dictatorships
+* -Centralized systems in computing
 
 slide2
 -More susceptible to corruption or failure
