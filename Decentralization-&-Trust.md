@@ -34,13 +34,20 @@ Centralized vs Decentralized
 * slide1
 * (self explanatory)
 
-The Reinvention of Trust
+Open Source Trust
 slide1
 * Decentralized tribes
+
+slide 2
 * Too many people
 * Anonymity
+
+slide 3
 * Power entrusted in Representatives leads to centralization
 * Leads to corruption
+
+
+slide 4
 * People VS. Code (would you rather trust people you don’t know or a line of open source code?)
 * Instead of Barack Obama / Code
 * Code can be audited 
