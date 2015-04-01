@@ -11,13 +11,13 @@ slide2
 * Central point of failure
 * The sun, solar system
 
-** Decentralized Systems **
-* slide1
+Decentralized Systems
+slide1
 * In context of Ethereum
 * Similar to filesharing
 * Napster example
 
-* slide2
+slide2
 * Mycelium
 * Forest
 * The universe
