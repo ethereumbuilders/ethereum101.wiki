@@ -35,7 +35,7 @@ Centralized vs Decentralized
 * (self explanatory)
 
 Open Source Trust
-slide1
+* slide1
 * Decentralized tribes
 
 slide 2
