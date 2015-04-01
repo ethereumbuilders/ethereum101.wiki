@@ -1,5 +1,5 @@
 # Links
-**Trello:** https://trello.com/b/VMR05fcH/ethereum-101
+**EthereumBuilders:** http://ethereum.builders/category/ethereum101
 
 
 # Topics
