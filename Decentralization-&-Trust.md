@@ -1,52 +1,52 @@
 Centralized Systems
 slide1
-* -Centralized systems can range in context 
-* -The solar system is a centralized system 
-* -Dictatorships
-* -Centralized systems in computing
+* Centralized systems can range in context 
+* The solar system is a centralized system 
+* Dictatorships
+* Centralized systems in computing
 
 slide2
--More susceptible to corruption or failure
--Relys on one central point
--Central point of failure
--The sun, solar system
+* More susceptible to corruption or failure
+* Relys on one central point
+* Central point of failure
+* The sun, solar system
 
-Decentralized Systems
-slide1
--In context of Ethereum
--Similar to filesharing
--Napster example
+** Decentralized Systems **
+* slide1
+* In context of Ethereum
+* Similar to filesharing
+* Napster example
 
-slide2
--Mycelium
--Forest
--The universe
--Multiverse
--But it’s ambiguous depending on your reference point
+* slide2
+* Mycelium
+* Forest
+* The universe
+* Multiverse
+* But it’s ambiguous depending on your reference point
 
-slide3
--Bitcoin
--Ethereum
--P2P Filesharing
+* slide3
+* Bitcoin
+* Ethereum
+* P2P Filesharing
 
 Centralized vs Decentralized
-slide1
-(self explanatory)
+* slide1
+* (self explanatory)
 
-The reinvention of trust
-slide1
-- Decentralized tribes
-- Too many people
-- Anonymity
-- Power entrusted in Representatives leads to centralization
-- Leads to corruption
-- People VS. Code (would you rather trust people you don’t know or a line of open source code?)
-- Instead of Barack Obama / Code
-- Code can be audited 
-- Power entrusted in technology instead of humans
-- Why the blockchain rules
-- Can reorganize social structures / organization in decentralized way
-- Far less corruptible, empowers people, can’t be shut down
+* The reinvention of trust
+* slide1
+* Decentralized tribes
+* Too many people
+* Anonymity
+* Power entrusted in Representatives leads to centralization
+* Leads to corruption
+* People VS. Code (would you rather trust people you don’t know or a line of open source code?)
+* Instead of Barack Obama / Code
+* Code can be audited 
+* Power entrusted in technology instead of humans
+* Why the blockchain rules
+* Can reorganize social structures / organization in decentralized way
+* Far less corruptible, empowers people, can’t be shut down
 
 
 
