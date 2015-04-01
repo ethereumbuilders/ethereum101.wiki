@@ -25,7 +25,7 @@ slide2
 * Multiverse
 * But it’s ambiguous depending on your reference point
 
-* slide3
+slide3
 * Bitcoin
 * Ethereum
 * P2P Filesharing
@@ -34,8 +34,8 @@ Centralized vs Decentralized
 * slide1
 * (self explanatory)
 
-* The reinvention of trust
-* slide1
+The Reinvention of Trust
+slide1
 * Decentralized tribes
 * Too many people
 * Anonymity
