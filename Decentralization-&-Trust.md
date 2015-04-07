@@ -1,34 +1,29 @@
+Presenter notes
+
 Centralized Systems
 
 slide1
-* Centralized systems can range in context 
-* The solar system is a centralized system 
-* Dictatorships
-* Centralized systems in computing
+* Centralized systems can range in context but usually refers to a system that has a central controller / influence on the other components of the system.
+*In Ethereum we're usually referring to centralized computing networks where one computer has information / control over other computers in a network.
+
 
 slide2
-* More susceptible to corruption or failure
-* Relys on one central point
-* Central point of failure
-* The sun, solar system
+* More susceptible to corruption or failure because it relies on one central point. If that point is compromised or destroyed so is the system.
+* The solar system is a centralized system, if you take away the sun the system is destroyed
+* Dictatorships. If you take away the dictator the regime is reformed into a new system
+* Your hard drive is a centralized system if it's destroyed so is the data on your computer.
 
 Decentralized Systems
 slide1
-* In context of Ethereum
-* Similar to filesharing
-* Napster example
+*self explanatory
 
 slide2
-* Mycelium
-* Forest
-* The universe
-* Multiverse
-* But it’s ambiguous depending on your reference point
+*A good example is peer-to-peer filesharing where everyone in the network is sharing data and there's no central computer managing everything.
 
 slide3
-* Bitcoin
-* Ethereum
-* P2P Filesharing
+* This is why torrenting can not be shut down, there's no central entity to sue / destroy (e.g. napster in the old days)
+
+* Just like torrents decentralized networks like Bitcoin and Ethereum can not be shut down easily, we must accept the technologies implications and adapt to it.
 
 Centralized vs Decentralized
 * slide1
@@ -49,8 +44,8 @@ slide 3
 
 slide 4
 * People VS. Code (would you rather trust people you don’t know or a line of open source code?)
-* Instead of Barack Obama / Code
-* Code can be audited 
+* Instead of voting for Barack Obama you can vote on a protocol that doesn't lie or tell the truth, it just is.
+* Code can be audited in an open source fashion. 
 * Power entrusted in technology instead of humans
 * Why the blockchain rules
 * Can reorganize social structures / organization in decentralized way
